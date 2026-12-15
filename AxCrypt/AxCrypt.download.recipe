@@ -11,7 +11,7 @@
 	<key>Input</key>
 	<dict>
 		<key>DOWNLOAD_URL</key>
-		<string>https://account.axcrypt.net/download/axcrypt-mac.pkg</string>
+		<string>https://downloader1.axcrypt.net/macos/axcrypt-3-appsetup.pkg</string>
 		<key>NAME</key>
 		<string>AxCrypt</string>
 	</dict>
